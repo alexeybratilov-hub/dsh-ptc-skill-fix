@@ -1,0 +1,5 @@
+# dsh-ptc-skill-fix: PTC-aware skill loading guidance for every agent in the profile.
+- insert:
+    - id: ptc-skill-fix
+      name: 'dsh-ptc-skill-fix'
+      config: {}

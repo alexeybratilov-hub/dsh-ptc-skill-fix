@@ -1,0 +1,24 @@
+{
+  "name": "dsh-ptc-skill-fix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "PTC-aware skill loading guidance: prevents DSH's skill catalog from telling PTC agents to call the non-callable `skill` tool directly.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-isolation=none tests/ptc-skill-fix.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "README.md",
+    "tests/ptc-skill-fix.test.mjs"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}
